@@ -1,6 +1,7 @@
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
+import { getDataDir } from "./storage-dir";
 import type {
   AdminPaymentSummary,
   CollectionTag,
@@ -42,7 +43,7 @@ function getDb(): SQLiteDatabase {
     throw new Error("Node built-in node:sqlite module is unavailable.");
   }
   const { DatabaseSync } = sqliteMod;
-  const dataDir = path.join(process.cwd(), "data");
+  const dataDir = getDataDir();
   fs.mkdirSync(dataDir, { recursive: true });
   const dbPath = path.join(dataDir, "snag.db");
   const db = new DatabaseSync(dbPath);

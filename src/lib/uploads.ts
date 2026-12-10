@@ -1,10 +1,13 @@
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
+import { getDataDir } from "./storage-dir";
 
 export type UploadBucket = "products" | "qr" | "receipts" | "editorial" | "reviews";
 
-const UPLOAD_ROOT = path.join(process.cwd(), "data", "uploads");
+function getUploadRoot(): string {
+  return path.join(getDataDir(), "uploads");
+}
 
 const ALLOWED_IMAGE_MIME: Record<string, string> = {
   "image/png": ".png",
@@ -66,7 +69,7 @@ export async function saveUploadedFile(
     );
   }
 
-  const dir = path.join(UPLOAD_ROOT, bucket);
+  const dir = path.join(getUploadRoot(), bucket);
   fs.mkdirSync(dir, { recursive: true });
 
   const safeName = `${Date.now()}-${crypto.randomBytes(8).toString("hex")}${ext}`;
@@ -95,8 +98,9 @@ export function resolveUploadPath(segments: string[]): {
   if (!/^[a-zA-Z0-9._-]+$/.test(filename)) {
     return null;
   }
-  const resolved = path.resolve(UPLOAD_ROOT, bucket, filename);
-  const rootResolved = path.resolve(UPLOAD_ROOT);
+  const uploadRoot = getUploadRoot();
+  const resolved = path.resolve(uploadRoot, bucket, filename);
+  const rootResolved = path.resolve(uploadRoot);
   if (!resolved.startsWith(rootResolved + path.sep)) {
     return null;
   }
