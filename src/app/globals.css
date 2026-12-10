@@ -1,0 +1,210 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="dark"] {
+  --canvas: #080808;
+  --surface: #0d0d0d;
+  --surface-2: #141414;
+  --surface-3: #1b1b1b;
+  --footer-bg: #060606;
+  --ink: #ffffff;
+  --ink-soft: #c9c4ba;
+  --ink-muted: #9a968e;
+  --line: #222222;
+  --line-strong: #333333;
+  --gold: #c5a15a;
+  --gold-hover: #d4b475;
+  --gold-ink: #c5a15a;
+  --gold-soft: #15120b;
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --canvas: #f5f3ee;
+  --surface: #ffffff;
+  --surface-2: #ece8df;
+  --surface-3: #e2ddd2;
+  --footer-bg: #eae5db;
+  --ink: #0b0b0b;
+  --ink-soft: #2e2b26;
+  --ink-muted: #666157;
+  --line: #dcd6ca;
+  --line-strong: #c2bab0;
+  --gold: #c5a15a;
+  --gold-hover: #b38e46;
+  --gold-ink: #8e6a20;
+  --gold-soft: #efe7d6;
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-background: var(--canvas);
+  --color-foreground: var(--ink);
+  --color-obsidian: #080808;
+  --color-charcoal: #171717;
+  --color-gold: #c5a15a;
+  --color-gold-light: #d4b475;
+  --color-cream: #f5f3ee;
+  --font-display: var(--font-barlow-condensed), "Arial Narrow", sans-serif;
+  --font-sans: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-script: var(--font-great-vibes), cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--canvas);
+  color: var(--ink);
+}
+
+body {
+  background-color: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+::selection {
+  background-color: #c5a15a;
+  color: #080808;
+}
+
+/* Theme semantic utilities */
+.theme-canvas {
+  background-color: var(--canvas);
+  color: var(--ink);
+}
+
+.theme-surface {
+  background-color: var(--surface);
+}
+
+.theme-surface-2 {
+  background-color: var(--surface-2);
+}
+
+.theme-surface-3 {
+  background-color: var(--surface-3);
+}
+
+.theme-footer {
+  background-color: var(--footer-bg);
+}
+
+.theme-ink {
+  color: var(--ink);
+}
+
+.theme-ink-soft {
+  color: var(--ink-soft);
+}
+
+.theme-ink-muted {
+  color: var(--ink-muted);
+}
+
+.theme-gold {
+  color: var(--gold-ink);
+}
+
+.theme-gold-soft {
+  background-color: var(--gold-soft);
+}
+
+.theme-border {
+  border-color: var(--line);
+}
+
+.theme-border-strong {
+  border-color: var(--line-strong);
+}
+
+.theme-input {
+  background-color: var(--surface-2);
+  border-color: var(--line-strong);
+  color: var(--ink);
+}
+
+/* Logo rendering: white-on-black PNG adapts cleanly to dark or light backgrounds */
+.snag-logo-adaptive {
+  mix-blend-mode: screen;
+}
+
+[data-theme="light"] .snag-logo-adaptive {
+  filter: invert(1);
+  mix-blend-mode: multiply;
+}
+
+.snag-logo-on-dark {
+  mix-blend-mode: screen;
+}
+
+/* Subtle luxury film grain overlay */
+.film-grain {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-script-brand {
+  font-family: var(--font-script);
+}
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-up {
+  animation: heroFadeUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-hero-up-delay-1 {
+  opacity: 0;
+  animation: heroFadeUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.14s forwards;
+}
+
+.animate-hero-up-delay-2 {
+  opacity: 0;
+  animation: heroFadeUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.28s forwards;
+}
+
+.animate-hero-up-delay-3 {
+  opacity: 0;
+  animation: heroFadeUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.42s forwards;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--canvas);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c5a15a;
+}

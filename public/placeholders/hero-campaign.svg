@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <radialGradient id="heroGlow" cx="58%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#C5A15A" stop-opacity="0.24"/>
+      <stop offset="42%" stop-color="#2A2112" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#080808" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C5A15A" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#F5F3EE" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#C5A15A" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="silhouetteGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1D1D1D"/>
+      <stop offset="55%" stop-color="#101010"/>
+      <stop offset="100%" stop-color="#080808"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.05"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="#080808"/>
+  <rect width="1600" height="900" fill="url(#heroGlow)"/>
+  <!-- Brutalist architectural gallery beams -->
+  <line x1="180" y1="0" x2="180" y2="900" stroke="#1E1E1E" stroke-width="1"/>
+  <line x1="800" y1="0" x2="800" y2="900" stroke="#1A1A1A" stroke-width="1"/>
+  <line x1="1420" y1="0" x2="1420" y2="900" stroke="#1E1E1E" stroke-width="1"/>
+  <line x1="0" y1="680" x2="1600" y2="680" stroke="#1C1C1C" stroke-width="1"/>
+  <!-- Gilded editorial frame backdrop -->
+  <rect x="760" y="96" width="540" height="680" stroke="url(#goldStroke)" stroke-width="1.2" opacity="0.55"/>
+  <rect x="778" y="114" width="504" height="644" stroke="#C5A15A" stroke-width="0.6" stroke-dasharray="6 6" opacity="0.3"/>
+  <!-- Primary foreground editorial silhouette (Model 1 in boxy tee & cap) -->
+  <g transform="translate(830, 145)">
+    <!-- Subtle halo rim -->
+    <circle cx="205" cy="140" r="175" stroke="#C5A15A" stroke-width="0.8" opacity="0.22"/>
+    <!-- Cap silhouette -->
+    <path d="M168 78 C168 42, 242 42, 242 78 L266 86 C235 94, 175 94, 152 84 Z" fill="#181818" stroke="#C5A15A" stroke-width="0.9" stroke-opacity="0.55"/>
+    <!-- Head/neck shadow -->
+    <path d="M174 84 C174 128, 236 128, 236 84" fill="#121212" stroke="#2D2D2D" stroke-width="1"/>
+    <rect x="184" y="122" width="42" height="36" fill="#111111"/>
+    <!-- Boxy oversized tee drape -->
+    <path d="M126 154 L182 142 C196 154, 214 154, 228 142 L284 154 L364 218 L322 292 L292 268 L296 565 L114 565 L118 268 L88 292 L46 218 Z" fill="url(#silhouetteGrad)" stroke="#C5A15A" stroke-width="1" stroke-opacity="0.4"/>
+    <!-- Ribbed collar & shoulder seams -->
+    <path d="M178 144 C195 162, 215 162, 232 144" stroke="#C5A15A" stroke-width="1.2" stroke-opacity="0.65"/>
+    <line x1="126" y1="154" x2="118" y2="268" stroke="#2B2B2B" stroke-width="1"/>
+    <line x1="284" y1="154" x2="292" y2="268" stroke="#2B2B2B" stroke-width="1"/>
+    <!-- Minimalist gilded art frame guide on chest (no invented product print) -->
+    <rect x="155" y="218" width="100" height="132" stroke="#C5A15A" stroke-width="0.9" stroke-opacity="0.45"/>
+    <rect x="163" y="226" width="84" height="116" stroke="#C5A15A" stroke-width="0.5" stroke-opacity="0.25"/>
+    <line x1="185" y1="284" x2="225" y2="284" stroke="#C5A15A" stroke-width="0.7" stroke-opacity="0.4"/>
+  </g>
+  <!-- Secondary background editorial silhouette -->
+  <g transform="translate(1070, 210)" opacity="0.55">
+    <path d="M110 70 C110 42, 168 42, 168 70 Z" fill="#141414" stroke="#333" stroke-width="0.8"/>
+    <path d="M74 132 L120 120 L166 120 L212 132 L268 186 L236 244 L214 224 L218 480 L62 480 L66 224 L44 244 L12 186 Z" fill="#0F0F0F" stroke="#2A2A2A" stroke-width="0.8"/>
+  </g>
+  <!-- Subtle technical atelier coordinates -->
+  <text x="802" y="742" fill="#8C8476" font-family="monospace" font-size="11" letter-spacing="4">EDITORIAL CAMPAIGN SLOT // REPLACE WITH MODEL PHOTOGRAPHY IN ADMIN</text>
+  <rect width="1600" height="900" filter="url(#grain)" opacity="0.9"/>
+</svg>

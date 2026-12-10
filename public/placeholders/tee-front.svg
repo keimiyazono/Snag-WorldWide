@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <radialGradient id="spot" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#C5A15A" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#151515" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#0C0C0C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="teeBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E1E1E"/>
+      <stop offset="50%" stop-color="#121212"/>
+      <stop offset="100%" stop-color="#0B0B0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="#0C0C0C"/>
+  <rect width="800" height="1000" fill="url(#spot)"/>
+  <rect x="44" y="44" width="712" height="912" stroke="#1E1E1E" stroke-width="1"/>
+  <!-- Tee Front Silhouette -->
+  <path d="M245 190 L336 168 C362 198, 438 198, 464 168 L555 190 L692 310 L620 426 L560 378 L566 820 L234 820 L240 378 L180 426 L108 310 Z" fill="url(#teeBody)" stroke="#C5A15A" stroke-width="1.2" stroke-opacity="0.45"/>
+  <!-- Ribbed Collar -->
+  <path d="M332 169 C362 214, 438 214, 468 169" stroke="#C5A15A" stroke-width="1.4" stroke-opacity="0.65"/>
+  <path d="M344 166 C368 196, 432 196, 456 166" stroke="#2D2D2D" stroke-width="1"/>
+  <!-- Drop-shoulder construction lines -->
+  <line x1="245" y1="190" x2="240" y2="378" stroke="#2B2B2B" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="555" y1="190" x2="560" y2="378" stroke="#2B2B2B" stroke-width="1" stroke-dasharray="4 4"/>
+  <!-- Front Graphic Placement Frame (placeholder only, no invented logo) -->
+  <rect x="308" y="295" width="184" height="245" stroke="#C5A15A" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="5 5"/>
+  <rect x="322" y="309" width="156" height="217" stroke="#2E2E2E" stroke-width="1"/>
+  <text x="400" y="410" text-anchor="middle" fill="#C5A15A" font-family="monospace" font-size="11" letter-spacing="3" opacity="0.75">FRONT PRINT AREA</text>
+  <text x="400" y="432" text-anchor="middle" fill="#777268" font-family="monospace" font-size="10" letter-spacing="2">UPLOAD ACTUAL PHOTO</text>
+  <!-- Hem tag indicator -->
+  <rect x="498" y="792" width="42" height="16" fill="#181818" stroke="#C5A15A" stroke-width="0.8" stroke-opacity="0.5"/>
+  <text x="400" y="908" text-anchor="middle" fill="#78736A" font-family="monospace" font-size="11" letter-spacing="3">FRONT VIEW PLACEHOLDER // REPLACE IN ADMIN</text>
+</svg>

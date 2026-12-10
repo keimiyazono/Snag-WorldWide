@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <rect width="800" height="1000" fill="#0C0C0C"/>
+  <rect x="44" y="44" width="712" height="912" stroke="#1E1E1E" stroke-width="1"/>
+  <ellipse cx="400" cy="645" rx="210" ry="22" fill="#050505"/>
+  <!-- Back crown + adjustable strap cutout -->
+  <path d="M200 560 C205 330, 595 330, 600 560 C550 582, 495 588, 465 566 C452 505, 348 505, 335 566 C305 588, 250 582, 200 560 Z" fill="#151515" stroke="#C5A15A" stroke-width="1.2" stroke-opacity="0.45"/>
+  <!-- Strap & Antique Brass Clasp -->
+  <rect x="332" y="538" width="136" height="22" fill="#1D1D1D" stroke="#2E2E2E" stroke-width="1"/>
+  <rect x="388" y="534" width="24" height="30" fill="#1A1710" stroke="#C5A15A" stroke-width="1.2"/>
+  <text x="400" y="908" text-anchor="middle" fill="#78736A" font-family="monospace" font-size="11" letter-spacing="3">CAP BACK / STRAP PLACEHOLDER // REPLACE IN ADMIN</text>
+</svg>
